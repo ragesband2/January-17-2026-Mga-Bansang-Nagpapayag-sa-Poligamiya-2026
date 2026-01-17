@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga Bansang Nagpapayag sa Poligamiya 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            color: #333;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2em;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            overflow-x: auto;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        tr:hover {
+            background-color: #e8f4fc;
+        }
+        
+        .country-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            transition: filter 2s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .country-img:hover {
+            filter: hue-rotate(180deg) saturate(150%);
+            box-shadow: 0 0 15px rgba(52, 152, 219, 0.7);
+            animation: glow 2s infinite alternate;
+        }
+        
+        @keyframes glow {
+            from {
+                box-shadow: 0 0 10px rgba(52, 152, 219, 0.7);
+            }
+            to {
+                box-shadow: 0 0 20px rgba(231, 76, 60, 0.7);
+            }
+        }
+        
+        .clickable {
+            color: #3498db;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        
+        .clickable:hover {
+            color: #2980b9;
+        }
+        
+        .status-legal {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        .status-limited {
+            color: #f39c12;
+            font-weight: bold;
+        }
+        
+        .status-illegal {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .voice-controls {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .voice-btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin: 0 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        
+        .voice-btn:hover {
+            background-color: #2980b9;
+        }
+        
+        .voice-btn.active {
+            background-color: #e74c3c;
+        }
+        
+        .region-header {
+            background-color: #34495e;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .info-box {
+            background-color: #e8f4fc;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mga Bansang Nagpapayag sa Poligamiya 2026</h1>
+        <p class="subtitle">Isang listahan ng mga bansa at ang kanilang legal na status tungkol sa poligamiya</p>
+    </header>
+    
+    <div class="info-box">
+        <p><strong>Paano gamitin:</strong> I-click ang mga salitang may kulay asul para marinig ang impormasyon sa Tagalog. Pindutin ang mga larawan para makita ang espesyal na epekto. Gamitin ang mga button sa ibaba para piliin ang boses na gusto mo.</p>
+    </div>
+    
+    <div class="voice-controls">
+        <button id="maleVoice" class="voice-btn">Lalaking Boses</button>
+        <button id="femaleVoice" class="voice-btn active">Babaeng Boses</button>
+    </div>
+    
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Bansa</th>
+                    <th>Rehiyon</th>
+                    <th>Legal na Status</th>
+                    <th>Kondisyon</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/algeria/50/50.jpg" alt="Algeria" class="country-img">
+                        <span class="clickable" data-text="Algeria">Algeria</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman at patunayan na kayang magbigay ng pantay na trato sa lahat ng asawa.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/cameroon/50/50.jpg" alt="Cameroon" class="country-img">
+                        <span class="clickable" data-text="Cameroon">Cameroon</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal ngunit bumababa ang bilang ng mga taong nagsasanay nito dahil sa mga modernong pananaw at ekonomikong dahilan.">Pormal na legal</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/egypt/50/50.jpg" alt="Egypt" class="country-img">
+                        <span class="clickable" data-text="Egypt">Egypt</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/libya/50/50.jpg" alt="Libya" class="country-img">
+                        <span class="clickable" data-text="Libya">Libya</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki. Ayon sa isang desisyon ng hukuman noong 2014, hindi na kailangan ang pahintulot mula sa unang asawa.">Para sa mga Muslim</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/kenya/50/50.jpg" alt="Kenya" class="country-img">
+                        <span class="clickable" data-text="Kenya">Kenya</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa unang asawa.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/mali/50/50.jpg" alt="Mali" class="country-img">
+                        <span class="clickable" data-text="Mali">Mali</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman at patunayan na kayang magbigay ng pantay na trato sa lahat ng asawa.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/morocco/50/50.jpg" alt="Morocco" class="country-img">
+                        <span class="clickable" data-text="Morocco">Morocco</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-limited">Limitado</span></td>
+                    <td><span class="clickable" data-text="Teknikal na legal ngunit halos imposible sa pagsasanay dahil sa mahigpit na kundisyon tulad ng pahintulot mula sa unang asawa at patunay ng kakayahang magbigay ng pantay na trato.">Mahigpit na kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/nigeria/50/50.jpg" alt="Nigeria" class="country-img">
+                        <span class="clickable" data-text="Nigeria">Nigeria</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal sa mga hilagang estado na may dominanteng populasyong Muslim. Ipinagbabawal sa mga estadong Kristiyano.">Rehiyonal na legal</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/senegal/50/50.jpg" alt="Senegal" class="country-img">
+                        <span class="clickable" data-text="Senegal">Senegal</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga lalaki na may limitasyon sa bilang ng asawa (karaniwang apat).">May limitasyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/southsudan/50/50.jpg" alt="South Sudan" class="country-img">
+                        <span class="clickable" data-text="South Sudan">South Sudan</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Karaniwang isinasagawa sa maraming lipunang Aprikano, kasama ang South Sudan.">Karaniwang isinasagawa</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/sudan/50/50.jpg" alt="Sudan" class="country-img">
+                        <span class="clickable" data-text="Sudan">Sudan</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/tanzania/50/50.jpg" alt="Tanzania" class="country-img">
+                        <span class="clickable" data-text="Tanzania">Tanzania</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/uganda/50/50.jpg" alt="Uganda" class="country-img">
+                        <span class="clickable" data-text="Uganda">Uganda</span>
+                    </td>
+                    <td>Africa</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/afghanistan/50/50.jpg" alt="Afghanistan" class="country-img">
+                        <span class="clickable" data-text="Afghanistan">Afghanistan</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/bahrain/50/50.jpg" alt="Bahrain" class="country-img">
+                        <span class="clickable" data-text="Bahrain">Bahrain</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/indonesia/50/50.jpg" alt="Indonesia" class="country-img">
+                        <span class="clickable" data-text="Indonesia">Indonesia</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may mahigpit na kundisyon tulad ng pahintulot mula sa unang asawa at patunay ng kakayahang magbigay ng pantay na trato.">Mahigpit na kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/iran/50/50.jpg" alt="Iran" class="country-img">
+                        <span class="clickable" data-text="Iran">Iran</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/iraq/50/50.jpg" alt="Iraq" class="country-img">
+                        <span class="clickable" data-text="Iraq">Iraq</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/jordan/50/50.jpg" alt="Jordan" class="country-img">
+                        <span class="clickable" data-text="Jordan">Jordan</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/kuwait/50/50.jpg" alt="Kuwait" class="country-img">
+                        <span class="clickable" data-text="Kuwait">Kuwait</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/maldives/50/50.jpg" alt="Maldives" class="country-img">
+                        <span class="clickable" data-text="Maldives">Maldives</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/oman/50/50.jpg" alt="Oman" class="country-img">
+                        <span class="clickable" data-text="Oman">Oman</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/qatar/50/50.jpg" alt="Qatar" class="country-img">
+                        <span class="clickable" data-text="Qatar">Qatar</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/saudiarabia/50/50.jpg" alt="Saudi Arabia" class="country-img">
+                        <span class="clickable" data-text="Saudi Arabia">Saudi Arabia</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/syria/50/50.jpg" alt="Syria" class="country-img">
+                        <span class="clickable" data-text="Syria">Syria</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/uae/50/50.jpg" alt="United Arab Emirates" class="country-img">
+                        <span class="clickable" data-text="United Arab Emirates">United Arab Emirates</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/yemen/50/50.jpg" alt="Yemen" class="country-img">
+                        <span class="clickable" data-text="Yemen">Yemen</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/malaysia/50/50.jpg" alt="Malaysia" class="country-img">
+                        <span class="clickable" data-text="Malaysia">Malaysia</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/philippines/50/50.jpg" alt="Philippines" class="country-img">
+                        <span class="clickable" data-text="Philippines">Philippines</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki sa ilalim ng Presidential Decree No. 1083 o ang Code of Muslim Personal Laws.">Para sa mga Muslim</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/pakistan/50/50.jpg" alt="Pakistan" class="country-img">
+                        <span class="clickable" data-text="Pakistan">Pakistan</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-legal">Legal</span></td>
+                    <td><span class="clickable" data-text="Legal para sa mga Muslim na lalaki na may kundisyon na kailangang makakuha ng pahintulot mula sa hukuman.">May kundisyon</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/turkey/50/50.jpg" alt="Turkey" class="country-img">
+                        <span class="clickable" data-text="Turkey">Turkey</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-illegal">Ilegal</span></td>
+                    <td><span class="clickable" data-text="Ilegal sa ilalim ng Turkish Civil Code ngunit paminsan-minsan pa ring isinasagawa sa mga rural na lugar.">Ilegal ngunit paminsan-minsan isinasagawa</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/thailand/50/50.jpg" alt="Thailand" class="country-img">
+                        <span class="clickable" data-text="Thailand">Thailand</span>
+                    </td>
+                    <td>Asia</td>
+                    <td><span class="status-illegal">Ilegal</span></td>
+                    <td><span class="clickable" data-text="Ilegal sa ilalim ng Thai Civil and Commercial Code ngunit paminsan-minsan pa ring isinasagawa sa mga rural na lugar.">Ilegal ngunit paminsan-minsan isinasagawa</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/canada/50/50.jpg" alt="Canada" class="country-img">
+                        <span class="clickable" data-text="Canada">Canada</span>
+                    </td>
+                    <td>Americas</td>
+                    <td><span class="status-illegal">Ilegal</span></td>
+                    <td><span class="clickable" data-text="Ilegal sa ilalim ng Canadian Criminal Code ngunit may ilang pagkilala sa mga poligamong kasal na gawa sa labas ng bansa.">Ilegal ngunit may ilang pagkilala</span></td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="https://picsum.photos/seed/usa/50/50.jpg" alt="United States" class="country-img">
+                        <span class="clickable" data-text="United States">United States</span>
+                    </td>
+                    <td>Americas</td>
+                    <td><span class="status-illegal">Ilegal</span></td>
+                    <td><span class="clickable" data-text="Ilegal sa lahat ng estado ngunit noong 2020, binaba ng Utah ang parusa para sa poligamiya mula felony sa isang klaseng misdemeanor.">Ilegal ngunit nababa ang parusa sa Utah</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <script>
+        // Text-to-speech functionality
+        let selectedVoice = null;
+        let voices = [];
+        let isFemaleVoice = true;
+        
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+            
+            // Select default voice based on gender preference
+            if (isFemaleVoice) {
+                selectedVoice = voices.find(voice => voice.name.includes('Female') || voice.name.includes('Zira') || voice.name.includes('Samantha')) || voices[0];
+            } else {
+                selectedVoice = voices.find(voice => voice.name.includes('Male') || voice.name.includes('David') || voice.name.includes('Mark')) || voices[0];
+            }
+        }
+        
+        // Load voices when they're ready
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        
+        // Initial load
+        loadVoices();
+        
+        // Voice selection buttons
+        document.getElementById('maleVoice').addEventListener('click', function() {
+            isFemaleVoice = false;
+            this.classList.add('active');
+            document.getElementById('femaleVoice').classList.remove('active');
+            loadVoices();
+        });
+        
+        document.getElementById('femaleVoice').addEventListener('click', function() {
+            isFemaleVoice = true;
+            this.classList.add('active');
+            document.getElementById('maleVoice').classList.remove('active');
+            loadVoices();
+        });
+        
+        // Speak text when clickable elements are clicked
+        document.querySelectorAll('.clickable').forEach(element => {
+            element.addEventListener('click', function() {
+                const text = this.getAttribute('data-text');
+                speakText(text);
+            });
+        });
+        
+        function speakText(text) {
+            // Cancel any ongoing speech
+            speechSynthesis.cancel();
+            
+            // Create a new utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Set the selected voice
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+            }
+            
+            // Set language to Filipino (Tagalog)
+            utterance.lang = 'fil-PH';
+            
+            // Set speech parameters
+            utterance.rate = 0.9; // Slightly slower for better comprehension
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+            
+            // Speak the text
+            speechSynthesis.speak(utterance);
+        }
+        
+        // Add glow effect to country images on click
+        document.querySelectorAll('.country-img').forEach(img => {
+            img.addEventListener('click', function() {
+                // Toggle glow effect
+                if (this.style.animation) {
+                    this.style.animation = '';
+                } else {
+                    this.style.animation = 'glow 2s infinite alternate';
+                }
+            });
+        });
+        
+        // Add hover effect to table rows
+        document.querySelectorAll('tbody tr').forEach(row => {
+            row.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.transition = 'transform 0.3s ease';
+                this.style.boxShadow = '0 4px 8px rgba(0,0,0,0.1)';
+            });
+            
+            row.addEventListener('mouseleave', function() {
+                this.style.transform = '';
+                this.style.boxShadow = '';
+            });
+        });
+    </script>
+</body>
+</html>
